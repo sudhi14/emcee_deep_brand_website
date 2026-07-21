@@ -1,19 +1,23 @@
 [
   {
-    "title": "South Asian Night",
-    "date": "2026-07-25",
-    "venue": "Dhoom, Toronto",
+    "title": "Desi after Dark",
+    "date": "2026-08-08",
+    "venue": "Mia, Toronto",
     "ticketUrl": "",
     "lineup": [
+      "Dj Knoxx",
       "Infinite Loop",
       "BeatMohi",
-      "TBH"
+      "Vodka"
     ],
     "tags": [
-      "Bollywood",
-      "House",
       "Indo House",
-      "Tech house"
+      "Bollywood",
+      "AfroBeat",
+      "Tech house",
+      "Dubstep",
+      "Drum & Bass",
+      "UKG"
     ],
     "presentedBy": "Fresh Ravers",
     "private": false
