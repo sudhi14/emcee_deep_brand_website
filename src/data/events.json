@@ -1,5 +1,25 @@
 [
   {
+    "title": "Rave Project 002",
+    "date": "2026-12-18",
+    "venue": "Geary Warehouse, Toronto",
+    "ticketUrl": "https://tickets.aftrdark.ca/e/fresh-ravers/rave-project-002",
+    "lineup": [
+      "Kelly Mazur",
+      "Infinite Loop",
+      "BeatMohi",
+      "Sydney Sarayeva"
+    ],
+    "tags": [
+      "Tech house",
+      "Base house",
+      "Techno",
+      "UKG"
+    ],
+    "presentedBy": "Fresh Ravers",
+    "private": false
+  },
+  {
     "title": "Desi after Dark",
     "date": "2026-08-08",
     "venue": "Mia, Toronto",
